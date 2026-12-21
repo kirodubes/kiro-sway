@@ -58,7 +58,6 @@ bindsym $mod+Shift+q kill
 bindsym $mod+f fullscreen
 bindsym $mod+Mod1+f fullscreen global
 bindsym $mod+Shift+space floating toggle
-bindsym $mod+Ctrl+space focus mode_toggle
 bindsym $mod+j split toggle
 bindsym $mod+w layout tabbed
 bindsym $mod+s layout stacking
@@ -153,7 +152,7 @@ bindsym Mod1+t exec variety --trash
 bindsym Mod1+f exec variety --favorite
 bindsym Mod1+Up exec variety --pause
 bindsym Mod1+Down exec variety --resume
-bindsym Mod1+w exec variety --selector
+bindsym $mod+Ctrl+space exec variety --selector
 bindsym Mod1+Shift+n exec sh -c 'variety --next; sleep 3; ~/.config/sway/scripts/set-theme.sh "$(variety --get)"'
 bindsym Mod1+Shift+p exec sh -c 'variety --previous; sleep 3; ~/.config/sway/scripts/set-theme.sh "$(variety --get)"'
 bindsym Mod1+Shift+t exec sh -c 'variety --trash; sleep 3; ~/.config/sway/scripts/set-theme.sh "$(variety --get)"'
